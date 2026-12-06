@@ -1,0 +1,10 @@
+{
+    "Accept": "text/plain",
+    "X-Expected-Status-Code": "302",
+    "User-Agent": "PostmanRuntime/7.39.1",
+    "Cache-Control": "no-cache",
+    "Postman-Token": "629fe78d-9976-4569-9cef-923596b8dcb0",
+    "Host": "127.0.0.1:43295",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive"
+}
