@@ -1,0 +1,1 @@
+{"error":"Error fetching description for the provided image","code":"DESCRIPTION_FETCH_FAILED","requestId":"f3499aa0-a4cb-4876-b2bb-9dd0e0b6a594"}
