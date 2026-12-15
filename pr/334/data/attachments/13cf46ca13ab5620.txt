@@ -1,1 +1,0 @@
-{"message":"OK","ready":true,"commit":null,"timestamp":1797345274291,"uptime":2.416290977}
